@@ -1,7 +1,8 @@
+<a href="https://www.tencentcloud.com/act/pro/cps?intl_cps_key=824745c56b8c5dbfcf775d99e292f774"><img src="https://dscache.tencent-cloud.cn/upload/nodir/1-085dd4d3974d05c2e2e3b5fdbeb81a7a0161b763.png" height="500"></a>
+
 ## 1. 设置配置文件 (以clash for windows为例)
 
 #### 1.1 选中`Profiles`标签，新建配置文件
-
 
 
 <img src="https://s3.ax1x.com/2020/11/21/D1CrcT.png" height="500">
